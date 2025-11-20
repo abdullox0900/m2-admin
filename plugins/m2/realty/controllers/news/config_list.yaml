@@ -1,0 +1,23 @@
+list:
+    columns:
+        title:
+            label: Title
+            searchable: true
+        is_published:
+            label: Published
+            type: switch
+        published_at:
+            label: 'Publish Date'
+            type: datetime
+        created_at:
+            label: Created
+            type: datetime
+modelClass: M2\Realty\Models\News
+title: News
+recordUrl: m2/realty/news/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt

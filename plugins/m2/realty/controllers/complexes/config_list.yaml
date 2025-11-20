@@ -1,0 +1,26 @@
+list:
+    columns:
+        title:
+            label: Title
+            searchable: true
+            sortable: true
+        price:
+            label: Price
+            sortable: true
+        published_at:
+            label: Published At
+            type: datetime
+            sortable: true
+        is_published:
+            label: Published
+            type: switch
+            sortable: true
+modelClass: M2\Realty\Models\Complex
+title: Complexes
+recordUrl: m2/realty/complexes/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt

@@ -1,0 +1,34 @@
+1.0.0: First version of realty
+1.0.1:
+    - Create Heroes Table
+    - create_heroes_table.php
+1.0.2:
+    - Create Hero Boxes Table
+    - remove_image_column_from_heroes_table.php
+1.0.3:
+    - Create Promo Boxes Table
+    - v1.0.3/create_promo_boxes_table.php
+1.0.4:
+    - Create News Table
+    - v1.0.4/create_news_table.php
+1.0.5:
+    - Create Videos Table
+    - v1.0.5/create_videos_table.php
+1.0.6:
+    - Create Subscribe Section Table
+    - v1.0.6/create_subscribe_section_table.php
+1.0.7:
+    - Create Subscriptions Table
+    - v1.0.7/create_subscriptions_table.php
+1.0.8:
+    - Create Cities Table
+    - v1.0.8/create_cities_table.php
+1.0.9:
+    - Create Offices Table
+    - v1.0.9/create_offices_table.php
+1.0.10:
+    - Create Complexes Table
+    - v1.0.10/create_complexes_table.php
+1.0.11:
+    - Create Contacts Table
+    - v1.0.11/create_contacts_table.php

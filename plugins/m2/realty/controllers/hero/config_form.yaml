@@ -1,0 +1,19 @@
+name: Hero Section
+modelClass: M2\Realty\Models\Hero
+defaultRedirect: m2/realty/hero
+create:
+    title: Create Hero
+    redirect: m2/realty/hero/update/:id
+    redirectClose: m2/realty/hero
+update:
+    title: Edit Hero
+    redirect: m2/realty/hero
+    redirectClose: m2/realty/hero
+form:
+    fields:
+        image:
+            label: 'Hero Image'
+            type: fileupload
+            mode: image
+            imageWidth: 800
+            imageHeight: 400

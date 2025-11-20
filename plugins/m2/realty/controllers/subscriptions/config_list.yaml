@@ -1,0 +1,22 @@
+list:
+    columns:
+        id:
+            label: ID
+            sortable: true
+        email:
+            label: Email
+            searchable: true
+            sortable: true
+        created_at:
+            label: Created
+            type: datetime
+            sortable: true
+modelClass: M2\Realty\Models\Subscription
+title: Subscriptions
+recordUrl: m2/realty/subscriptions/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt

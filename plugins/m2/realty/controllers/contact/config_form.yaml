@@ -1,0 +1,27 @@
+modelClass: M2\Realty\Models\Contact
+name: Contact
+defaultRedirect: m2/realty/contact
+create: false
+form:
+    fields:
+        phone:
+            label: Phone
+            type: text
+            span: left
+        address:
+            label: Address
+            type: textarea
+            size: large
+            span: right
+        socials:
+            label: Socials
+            type: repeater
+            prompt: Add social link
+            form:
+                fields:
+                    icon:
+                        label: Icon
+                        type: text
+                    url:
+                        label: URL
+                        type: text

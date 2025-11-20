@@ -1,0 +1,28 @@
+modelClass: M2\Realty\Models\PromoBoxes
+name: Promo Boxes
+defaultRedirect: m2/realty/promoboxes
+create: false
+edit:
+    title: 'Promo / Section Boxes'
+    redirect: m2/realty/promoboxes
+    redirectClose: m2/realty/promoboxes
+form:
+    fields:
+        box_1_title:
+            label: 'Box 1 Title'
+            type: text
+        box_1_description:
+            label: 'Box 1 Description'
+            type: textarea
+            size: small
+        box_2_title:
+            label: 'Box 2 Title'
+            type: text
+        box_2_description:
+            label: 'Box 2 Description'
+            type: textarea
+            size: small
+        box_3_title:
+            label: 'Box 3 Title'
+            type: text
+        

@@ -1,0 +1,30 @@
+name: Cities
+modelClass: M2\Realty\Models\City
+defaultRedirect: m2/realty/cities
+form:
+    fields:
+        name:
+            label: Name
+            type: text
+            span: left
+        slug:
+            label: Slug
+            type: text
+            span: right
+            comment: 'Optional. Leave blank to generate automatically.'
+        is_active:
+            label: Active
+            type: checkbox
+            span: left
+        sort_order:
+            label: Sort Order
+            type: number
+            span: right
+create:
+    title: 'Create City'
+    redirect: m2/realty/cities/update/:id
+    redirectClose: m2/realty/cities
+update:
+    title: 'Edit City'
+    redirect: m2/realty/cities
+    redirectClose: m2/realty/cities

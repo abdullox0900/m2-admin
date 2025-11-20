@@ -1,0 +1,49 @@
+name: Offices
+modelClass: M2\Realty\Models\Office
+defaultRedirect: m2/realty/offices
+form:
+    fields:
+        name:
+            label: Name
+            type: text
+            span: full
+        phone:
+            label: Phone
+            type: text
+            span: left
+        address:
+            label: Address
+            type: text
+            span: right
+        working_hours:
+            label: Working hours
+            type: textarea
+            size: large
+            span: full
+        latitude:
+            label: Latitude
+            type: text
+            span: left
+        longitude:
+            label: Longitude
+            type: text
+            span: right
+        image:
+            label: Image
+            type: fileupload
+            mode: image
+            imageWidth: 400
+            imageHeight: 300
+            span: left
+        is_active:
+            label: Active
+            type: checkbox
+            span: right
+create:
+    title: 'Create Office'
+    redirect: m2/realty/offices/update/:id
+    redirectClose: m2/realty/offices
+update:
+    title: 'Edit Office'
+    redirect: m2/realty/offices
+    redirectClose: m2/realty/offices

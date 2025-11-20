@@ -1,0 +1,31 @@
+name: Subscriptions
+modelClass: M2\Realty\Models\Subscription
+defaultRedirect: m2/realty/subscriptions
+form:
+    fields:
+        email:
+            label: Email
+            type: text
+            span: full
+            attributes:
+                readonly: readonly
+        created_at:
+            label: Created At
+            type: text
+            span: left
+            attributes:
+                readonly: readonly
+        updated_at:
+            label: Updated At
+            type: text
+            span: right
+            attributes:
+                readonly: readonly
+create:
+    title: 'Create Subscription'
+    redirect: m2/realty/subscriptions/update/:id
+    redirectClose: m2/realty/subscriptions
+update:
+    title: 'Edit Subscription'
+    redirect: m2/realty/subscriptions
+    redirectClose: m2/realty/subscriptions

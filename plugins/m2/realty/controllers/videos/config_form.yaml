@@ -1,0 +1,47 @@
+name: Videos
+modelClass: M2\Realty\Models\Video
+defaultRedirect: m2/realty/videos
+form:
+    fields:
+        title:
+            label: Title
+            span: left
+        slug:
+            label: Slug
+            span: right
+            preset:
+                field: title
+                type: slug
+        cover:
+            label: Cover Image
+            type: fileupload
+            mode: image
+            span: left
+            imageWidth: 800
+            imageHeight: 450
+        video_file:
+            label: Video File
+            type: fileupload
+            mode: file
+            span: right
+        video_url:
+            label: External Video URL
+            type: text
+            span: full
+        published_at:
+            label: Publish At
+            type: datepicker
+            mode: datetime
+            span: left
+        is_published:
+            label: Published?
+            type: switch
+            span: right
+create:
+    title: 'Create Video'
+    redirect: m2/realty/videos/update/:id
+    redirectClose: m2/realty/videos
+update:
+    title: 'Edit Video'
+    redirect: m2/realty/videos
+    redirectClose: m2/realty/videos

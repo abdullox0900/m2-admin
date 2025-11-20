@@ -1,0 +1,7 @@
+fields:
+    image:
+        label: 'Hero Image'
+        type: fileupload
+        mode: image
+        imageWidth: 800
+        imageHeight: 400

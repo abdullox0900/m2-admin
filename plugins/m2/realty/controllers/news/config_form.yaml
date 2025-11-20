@@ -1,0 +1,47 @@
+name: News
+modelClass: M2\Realty\Models\News
+defaultRedirect: m2/realty/news
+form:
+    tabs:
+        fields:
+            title:
+                label: Title
+                span: left
+            slug:
+                label: Slug
+                span: right
+                preset:
+                    field: title
+                    type: slug
+            excerpt:
+                label: Excerpt
+                type: textarea
+                size: small
+                span: full
+            content:
+                label: Content
+                type: richeditor
+                size: huge
+                span: full
+            image:
+                label: Featured Image
+                type: fileupload
+                mode: image
+                span: left
+            is_published:
+                label: Published?
+                type: switch
+                span: right
+            published_at:
+                label: Publish Date
+                type: datepicker
+                mode: datetime
+                span: right
+create:
+    title: 'Create News'
+    redirect: m2/realty/news/update/:id
+    redirectClose: m2/realty/news
+update:
+    title: 'Edit News'
+    redirect: m2/realty/news
+    redirectClose: m2/realty/news

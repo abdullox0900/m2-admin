@@ -1,0 +1,28 @@
+list:
+    columns:
+        id:
+            label: ID
+            sortable: true
+        name:
+            label: Name
+            searchable: true
+            sortable: true
+        is_active:
+            label: Active
+            type: switch
+        sort_order:
+            label: Sort Order
+            sortable: true
+        created_at:
+            label: Created
+            type: datetime
+            sortable: true
+modelClass: M2\Realty\Models\City
+title: Cities
+recordUrl: m2/realty/cities/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt

@@ -1,0 +1,21 @@
+modelClass: M2\Realty\Models\SubscribeSection
+name: Subscribe Section
+defaultRedirect: m2/realty/subscribesection
+create: false
+edit:
+    title: 'Subscribe Section'
+    redirect: m2/realty/subscribesection
+    redirectClose: m2/realty/subscribesection
+form:
+    fields:
+        title:
+            label: Title
+            type: text
+        description_1:
+            label: 'Description 1'
+            type: textarea
+            size: large
+        description_2:
+            label: 'Description 2'
+            type: textarea
+            size: large

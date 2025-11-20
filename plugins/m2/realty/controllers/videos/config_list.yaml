@@ -1,0 +1,22 @@
+list:
+    columns:
+        title:
+            label: Title
+            searchable: true
+            sortable: true
+        published_at:
+            label: 'Published At'
+            type: datetime
+            sortable: true
+        is_published:
+            label: Published
+            type: switch
+modelClass: M2\Realty\Models\Video
+title: Videos
+recordUrl: m2/realty/videos/update/:id
+noRecordsMessage: backend::lang.list.no_records
+recordsPerPage: 20
+toolbar:
+    buttons: list_toolbar
+    search:
+        prompt: backend::lang.list.search_prompt

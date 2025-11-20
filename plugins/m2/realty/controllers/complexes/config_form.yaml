@@ -1,0 +1,55 @@
+name: Complexes
+modelClass: M2\Realty\Models\Complex
+defaultRedirect: m2/realty/complexes
+form:
+    fields:
+        title:
+            label: Title
+            type: text
+            span: left
+        slug:
+            label: Slug
+            type: text
+            span: right
+            preset:
+                field: title
+                type: slug
+        price:
+            label: Price
+            type: text
+            span: left
+        price_label:
+            label: Price Label
+            type: text
+            span: right
+        image:
+            label: Image
+            type: fileupload
+            mode: image
+            span: left
+        location:
+            label: Location
+            type: text
+            span: right
+        tags:
+            label: Tags
+            type: textarea
+            size: small
+            span: full
+        is_published:
+            label: Published
+            type: checkbox
+            span: left
+        published_at:
+            label: Publish Date
+            type: datepicker
+            mode: datetime
+            span: right
+create:
+    title: 'Create Complex'
+    redirect: m2/realty/complexes/update/:id
+    redirectClose: m2/realty/complexes
+update:
+    title: 'Edit Complex'
+    redirect: m2/realty/complexes
+    redirectClose: m2/realty/complexes
